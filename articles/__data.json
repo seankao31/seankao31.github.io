@@ -1,1 +1,1 @@
-{"type":"data","nodes":[null,{"type":"data","data":[{"posts":1,"total":10},[2],{"title":3,"slug":4,"excerpt":5,"coverImage":6,"coverWidth":6,"coverHeight":6,"date":7,"categories":8},"Sample Post","sample_post","Sample post.",null,"2025-11-03",[9],"sample category",1],"uses":{}}]}
+{"type":"data","nodes":[null,{"type":"data","data":[{"posts":1,"total":9},[2],{"title":3,"slug":4,"excerpt":5,"coverImage":5,"coverWidth":5,"coverHeight":5,"date":6,"categories":7},"寫在 2024 年末","retro_2024",null,"2024-12-31",[8],"life",1],"uses":{}}]}
