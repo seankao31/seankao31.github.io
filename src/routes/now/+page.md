@@ -5,32 +5,19 @@
 
 # What am I up to?
 
-(This is a [now page](https://nownownow.com/), and if you have your own site, [you should make one](https://nownownow.com/about), too.)
-
-_Updated: 2026-04-22 in Taipei, Taiwan_
+_Updated: 2026-12-31 in Taipei, Taiwan_
 
 ---
 
-###### Abstract Game AI
+- **New Year Routines.** Working on my life plan for 2027. Might write a post about it.
+- **Reading.** As always. Recently on personal development and sociology. Will update to [/reading](https://yhkao.com/reading) (if I remember to).
+- **Workout.** Quite a new addition to my life. I'm pretty determined this time around.
+- **Tarot.** Learning the basics with the Universal Waite Tarot Deck.
+- **Abstract Game AI.** Have been building learning agents and analysis tools for games at [abstractclass.org](https://abstractclass.org).
+- **Planner/Journal.** Got myself a notebook planner to work with in 2027.
+- **Path of Exile 2.** My beloved game. Also working on a side project for it. I don't see myself releasing it, though.
+- **Game Dev.** Working on some platformer games.
 
-Building a bot for the game [Enclosure](https://www.youtube.com/watch?v=BiVaY09xgZ4) and its analysis tool.
+---
 
-###### Chess
-
-Lots of chess memes in my feed. Might as well try it out.
-
-###### VALORANT
-
-Complete newbie to FPS games, but why not?
-
-###### Reading
-
-On a quest to read every single Brandon Sanderson's book.
-
-###### FFXIV Coding Projects
-
-Working on various projects for the FFXIV game.
-
-- https://github.com/seankao31/ffxiv-universalis-alert-script
-- https://github.com/seankao31/ffxiv-rowenas-secret
-- https://github.com/seankao31/ffxiv-triple-triad-companion
+This is a [now page](https://nownownow.com/). If you have your own site, [you should make one](https://nownownow.com/about), too.
